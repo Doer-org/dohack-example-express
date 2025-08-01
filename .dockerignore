@@ -1,0 +1,10 @@
+.git
+.gitignore
+README.md
+docker-compose*.yml
+.env*
+*/node_modules
+*/build
+*/dist
+*/.react-router
+*.log
