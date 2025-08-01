@@ -8,20 +8,20 @@
     "start": "node dist/server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "dependencies": {
-    "express": "^4.21.2",
-    "cors": "^2.8.5",
-    "uuid": "^11.0.7"
-  },
-  "devDependencies": {
-    "@types/express": "^5.0.2",
-    "@types/cors": "^2.8.17",
-    "@types/uuid": "^10.0.1",
-    "@types/node": "^20.19.9",
-    "tsx": "^4.22.1",
-    "typescript": "^5.8.3"
-  },
   "author": "",
   "license": "ISC",
-  "description": "Express.js backend for Othello game"
+  "description": "Express.js backend for Othello game",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.1.0",
+    "@types/uuid": "^10.0.0",
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.2"
+  }
 }
